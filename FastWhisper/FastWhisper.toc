@@ -1,7 +1,7 @@
-## Interface: 120100, 120007, 120005, 120105, 120107
+## Interface: 120100, 120007, 120005, 120105, 120107, 120200
 ## Title: |cffd6266cFastWhisper|r
 ## Author: BloodDragon2580
-## Version: 12.1
+## Version: 12.2
 ## SavedVariables: FastWhisperDB
 ## IconTexture: Interface\AddOns\FastWhisper\Media\Texture\logo
 
